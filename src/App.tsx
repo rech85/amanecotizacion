@@ -270,6 +270,8 @@ function App() {
                 <div className="text-primary font-semibold mb-4" style={{ fontSize: '1.2rem' }}>Ligado a Licencia CRM</div>
                 <div style={{ fontSize: '0.9rem', color: 'var(--color-primary)', fontWeight: '600' }}>Incluye:</div>
                 <ul className="feature-list" style={{ marginTop: '0.5rem', marginBottom: '1rem' }}>
+                  <li>Soporte en horario de oficina</li>
+                  <li>Respuesta en menos de 24 hrs hábiles</li>
                   <li>Soporte vía videoconferencia</li>
                   <li>Resolución de problemas técnicos</li>
                   <li>Aclaración de dudas sobre funcionamiento</li>
@@ -393,7 +395,7 @@ function App() {
                         <div>
                           <input type="radio" value="basico" checked={supportLevel === 'basico'} onChange={() => setSupportLevel('basico')} />
                           <div className="font-semibold text-secondary">Básico (Incluido)</div>
-                          <div className="text-light" style={{ fontSize: '0.85rem' }}>Soporte técnico por videoconferencia y aclaración de dudas.</div>
+                          <div className="text-light" style={{ fontSize: '0.85rem' }}>Horario de oficina, respuesta &lt; 24h hábiles. Videoconferencias y dudas.</div>
                         </div>
                       </div>
                       <div className="font-semibold text-primary">$0 /mes</div>
